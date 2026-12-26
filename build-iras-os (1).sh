@@ -44,7 +44,6 @@ pipewire-alsa
 wireplumber
 ufw
 gufw
-arc-gtk-theme
 papirus-icon-theme
 noto-fonts
 noto-fonts-emoji
