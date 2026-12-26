@@ -1,0 +1,16 @@
+name: Build Iras OS
+on: workflow_dispatch
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    container:
+      image: archlinux:latest
+      options: --privileged
+    steps:
+      - uses: actions/checkout@v4
+      - run: pacman -Syu --noconfirm
+      - run: bash build-iras-os.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: iras-os
+          path: out/*.iso
