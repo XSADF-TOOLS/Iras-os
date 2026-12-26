@@ -9,7 +9,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: pacman -Syu --noconfirm
-      - run: bash build-iras-os.sh
+      - run: bash "build-iras-os (1).sh"
       - uses: actions/upload-artifact@v4
         with:
           name: iras-os
